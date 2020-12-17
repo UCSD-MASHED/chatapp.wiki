@@ -1,3 +1,2 @@
-This is the wiki containing the artifacts for our chat application, TaterTalk.
 
-This wiki does not include code-level documentation. To find that, you can go [here](https://ucsd-mashed.github.io/TaterTalkDoc/).
+This Wiki is not where to look for our documentation. You can find links pointing to it in our README or you can look into the `artifacts` folder.
